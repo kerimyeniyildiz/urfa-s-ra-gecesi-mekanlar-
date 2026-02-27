@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  
+  --color-urfa-red: #8B1E0F;
+  --color-urfa-gold: #D4AF37;
+  --color-urfa-dark: #1A1210;
+  --color-urfa-light: #FDFBF7;
+  --color-urfa-border: #E5D5C5;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-urfa-light);
+  color: var(--color-urfa-dark);
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+.kilim-pattern {
+  background-color: #8b1e0f;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4af37' fill-opacity='0.15'%3E%3Cpath d='M30 30L15 15 0 30l15 15L30 30zm30 0L45 15 30 30l15 15L60 30zM15 45L0 60h30L15 45zm30 0L30 60h30L45 45zM15 15L0 0h30L15 15zm30 0L30 0h30L45 15z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.kilim-border {
+  position: relative;
+}
+.kilim-border::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background-image: url("data:image/svg+xml,%3Csvg width='20' height='8' viewBox='0 0 20 8' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M10 8L0 0h20L10 8z' fill='%238B1E0F'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+}
